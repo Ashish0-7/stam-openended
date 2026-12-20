@@ -1,0 +1,17 @@
+{
+  "app_name": "Swag Labs E-Commerce Demo",
+  "base_url": "https://www.saucedemo.com/",
+  "browser": "chrome",
+  "headless": true,
+  "window_width": 1400,
+  "window_height": 900,
+  "implicit_wait_sec": 0,
+  "explicit_wait_sec": 12,
+  "page_load_timeout_sec": 30,
+  "capture_step_screenshots": true,
+  "data_source": "data/test_cases.csv",
+  "excel_source": "data/test_data.xlsx",
+  "locators_file": "data/locators.json",
+  "report_dir": "reports",
+  "screenshot_dir": "screenshots"
+}

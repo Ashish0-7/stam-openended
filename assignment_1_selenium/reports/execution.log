@@ -1,0 +1,91 @@
+2026-12-20 19:07:05,566 | INFO | [TC01] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:06,190 | INFO | [TC01] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:06,594 | INFO | [TC01] STEP: Located login fields and submitted credentials for 'standard_user'.
+2026-12-20 19:07:06,692 | INFO | [TC01] ASSERT PASS | URL contains expected post-login path | expected='/inventory.html' | actual='https://www.saucedemo.com/inventory.html'
+2026-12-20 19:07:06,692 | INFO | [TC01] ASSERT PASS | Inventory page heading matches expected title | expected='Products' | actual='Products'
+2026-12-20 19:07:06,850 | INFO | [TC01] RESULT: PASS (3.99s)
+2026-12-20 19:07:09,178 | INFO | [TC01] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:10,310 | INFO | [TC02] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:10,940 | INFO | [TC02] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:11,406 | INFO | [TC02] STEP: Submitted negative/validation login data from file.
+2026-12-20 19:07:11,453 | INFO | [TC02] ASSERT PASS | Error banner displays expected message | expected='Username and password do not match' | actual='Epic sadface: Username and password do not match any user in this service'
+2026-12-20 19:07:11,489 | INFO | [TC02] ASSERT PASS | User remains on login page | expected='True' | actual='True'
+2026-12-20 19:07:11,489 | INFO | [TC02] ASSERT PASS | Current URL retains login route | expected='/' | actual='https://www.saucedemo.com/'
+2026-12-20 19:07:11,563 | INFO | [TC02] RESULT: PASS (2.38s)
+2026-12-20 19:07:13,889 | INFO | [TC02] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:15,216 | INFO | [TC03] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:15,883 | INFO | [TC03] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:16,466 | INFO | [TC03] STEP: Submitted negative/validation login data from file.
+2026-12-20 19:07:16,514 | INFO | [TC03] ASSERT PASS | Error banner displays expected message | expected='Sorry, this user has been locked out.' | actual='Epic sadface: Sorry, this user has been locked out.'
+2026-12-20 19:07:16,550 | INFO | [TC03] ASSERT PASS | User remains on login page | expected='True' | actual='True'
+2026-12-20 19:07:16,550 | INFO | [TC03] ASSERT PASS | Current URL retains login route | expected='/' | actual='https://www.saucedemo.com/'
+2026-12-20 19:07:16,633 | INFO | [TC03] RESULT: PASS (2.74s)
+2026-12-20 19:07:18,970 | INFO | [TC03] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:19,970 | INFO | [TC04] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:20,547 | INFO | [TC04] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:20,775 | INFO | [TC04] STEP: Submitted negative/validation login data from file.
+2026-12-20 19:07:20,834 | INFO | [TC04] ASSERT PASS | Error banner displays expected message | expected='Username is required' | actual='Epic sadface: Username is required'
+2026-12-20 19:07:20,866 | INFO | [TC04] ASSERT PASS | User remains on login page | expected='True' | actual='True'
+2026-12-20 19:07:20,866 | INFO | [TC04] ASSERT PASS | Current URL retains login route | expected='/' | actual='https://www.saucedemo.com/'
+2026-12-20 19:07:20,941 | INFO | [TC04] RESULT: PASS (1.97s)
+2026-12-20 19:07:23,249 | INFO | [TC04] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:24,370 | INFO | [TC05] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:25,120 | INFO | [TC05] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:25,547 | INFO | [TC05] STEP: Logged in as 'standard_user'.
+2026-12-20 19:07:25,765 | INFO | [TC05] STEP: Selected sort option 'lohi' from dropdown.
+2026-12-20 19:07:25,859 | INFO | [TC05] ASSERT PASS | Catalog prices are sorted in ascending order | expected='[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]' | actual='[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]'
+2026-12-20 19:07:26,035 | INFO | [TC05] RESULT: PASS (2.78s)
+2026-12-20 19:07:28,401 | INFO | [TC05] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:29,770 | INFO | [TC06] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:30,423 | INFO | [TC06] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:30,847 | INFO | [TC06] STEP: Logged in as 'standard_user'.
+2026-12-20 19:07:31,031 | INFO | [TC06] STEP: Selected sort option 'za' from dropdown.
+2026-12-20 19:07:31,107 | INFO | [TC06] ASSERT PASS | Catalog names are sorted in descending alphabetical order | expected="['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']" | actual="['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']"
+2026-12-20 19:07:31,244 | INFO | [TC06] RESULT: PASS (2.84s)
+2026-12-20 19:07:33,567 | INFO | [TC06] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:34,786 | INFO | [TC07] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:35,481 | INFO | [TC07] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:36,194 | INFO | [TC07] STEP: Added product from data file to cart: 'Sauce Labs Backpack'.
+2026-12-20 19:07:36,294 | INFO | [TC07] STEP: Added product from data file to cart: 'Sauce Labs Bike Light'.
+2026-12-20 19:07:36,329 | INFO | [TC07] ASSERT PASS | Cart badge count matches added items | expected='2' | actual='2'
+2026-12-20 19:07:36,443 | INFO | [TC07] STEP: Navigated to Shopping Cart page.
+2026-12-20 19:07:36,501 | INFO | [TC07] ASSERT PASS | Cart page URL matches expected path | expected='/cart.html' | actual='https://www.saucedemo.com/cart.html'
+2026-12-20 19:07:36,570 | INFO | [TC07] ASSERT PASS | Cart page title matches expected title | expected='Your Cart' | actual='Your Cart'
+2026-12-20 19:07:36,570 | INFO | [TC07] ASSERT PASS | All added products appear inside cart | expected="['Sauce Labs Backpack', 'Sauce Labs Bike Light']" | actual="['Sauce Labs Backpack', 'Sauce Labs Bike Light']"
+2026-12-20 19:07:36,666 | INFO | [TC07] RESULT: PASS (3.10s)
+2026-12-20 19:07:39,069 | INFO | [TC07] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:40,206 | INFO | [TC08] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:40,856 | INFO | [TC08] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:41,811 | INFO | [TC08] STEP: Added 2 products from data file to cart.
+2026-12-20 19:07:42,101 | INFO | [TC08] STEP: Removed product from cart: 'Sauce Labs Backpack'.
+2026-12-20 19:07:42,165 | INFO | [TC08] ASSERT PASS | Cart badge updated after removal | expected='1' | actual='1'
+2026-12-20 19:07:42,165 | INFO | [TC08] ASSERT PASS | Remaining cart items match expectation | expected="['Sauce Labs Bolt T-Shirt']" | actual="['Sauce Labs Bolt T-Shirt']"
+2026-12-20 19:07:42,255 | INFO | [TC08] RESULT: PASS (3.19s)
+2026-12-20 19:07:44,594 | INFO | [TC08] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:45,676 | INFO | [TC09] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:46,288 | INFO | [TC09] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:47,601 | INFO | [TC09] STEP: Submitted checkout form with incomplete customer data from file.
+2026-12-20 19:07:47,643 | INFO | [TC09] ASSERT PASS | Checkout validation error matches expected text | expected='Postal Code is required' | actual='Error: Postal Code is required'
+2026-12-20 19:07:47,658 | INFO | [TC09] ASSERT PASS | User remains on checkout step one | expected='/checkout-step-one.html' | actual='https://www.saucedemo.com/checkout-step-one.html'
+2026-12-20 19:07:47,733 | INFO | [TC09] RESULT: PASS (3.14s)
+2026-12-20 19:07:50,088 | INFO | [TC09] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:51,152 | INFO | [TC10] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:51,830 | INFO | [TC10] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:52,239 | INFO | [TC10] STEP: Logged in as 'standard_user'.
+2026-12-20 19:07:52,487 | INFO | [TC10] STEP: Added products to cart: Sauce Labs Backpack, Sauce Labs Fleece Jacket.
+2026-12-20 19:07:52,515 | INFO | [TC10] ASSERT PASS | Cart badge count before checkout | expected='2' | actual='2'
+2026-12-20 19:07:53,042 | INFO | [TC10] STEP: Entered customer details from file (name=Aarav Sharma, postal=560001, mobile=9876543210).
+2026-12-20 19:07:53,254 | INFO | [TC10] ASSERT PASS | Checkout overview total equals subtotal plus tax | expected='86.38' | actual='86.38'
+2026-12-20 19:07:53,346 | INFO | [TC10] STEP: Clicked Finish button to place order.
+2026-12-20 19:07:53,399 | INFO | [TC10] ASSERT PASS | Order confirmation URL matches expected path | expected='/checkout-complete.html' | actual='https://www.saucedemo.com/checkout-complete.html'
+2026-12-20 19:07:53,399 | INFO | [TC10] ASSERT PASS | Order confirmation header matches expected text | expected='Thank you for your order!' | actual='Thank you for your order!'
+2026-12-20 19:07:53,486 | INFO | [TC10] RESULT: PASS (3.40s)
+2026-12-20 19:07:55,788 | INFO | [TC10] STEP: Closed WebDriver session cleanly (driver.quit).
+2026-12-20 19:07:57,115 | INFO | [TC11] STEP: Created WebDriver session (chrome).
+2026-12-20 19:07:58,907 | INFO | [TC11] STEP: Navigated to base URL from config: https://www.saucedemo.com/
+2026-12-20 19:07:59,310 | INFO | [TC11] STEP: Logged in as 'standard_user'.
+2026-12-20 19:08:00,099 | INFO | [TC11] STEP: Opened menu and clicked Logout link.
+2026-12-20 19:08:00,120 | INFO | [TC11] ASSERT PASS | Login button visible after logout | expected='True' | actual='True'
+2026-12-20 19:08:00,134 | INFO | [TC11] ASSERT PASS | URL redirected to login page | expected='/' | actual='https://www.saucedemo.com/'
+2026-12-20 19:08:00,237 | INFO | [TC11] RESULT: PASS (4.45s)
+2026-12-20 19:08:02,536 | INFO | [TC11] STEP: Closed WebDriver session cleanly (driver.quit).

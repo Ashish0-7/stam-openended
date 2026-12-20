@@ -1,0 +1,48 @@
+{
+  "login": {
+    "username_input": {"by": "id", "value": "user-name"},
+    "password_input": {"by": "id", "value": "password"},
+    "login_button": {"by": "id", "value": "login-button"},
+    "error_banner": {"by": "css", "value": "[data-test='error']"}
+  },
+  "inventory": {
+    "page_title": {"by": "css", "value": ".title"},
+    "sort_dropdown": {"by": "css", "value": "[data-test='product-sort-container']"},
+    "item_card": {"by": "css", "value": ".inventory_item"},
+    "item_name": {"by": "css", "value": ".inventory_item_name"},
+    "item_price": {"by": "css", "value": ".inventory_item_price"},
+    "product_action_button_template": {
+      "by": "xpath",
+      "value": "//div[contains(@class,'inventory_item')][.//div[contains(@class,'inventory_item_name') and normalize-space(.)='{product_name}']]//button"
+    },
+    "cart_badge": {"by": "css", "value": ".shopping_cart_badge"},
+    "cart_link": {"by": "css", "value": ".shopping_cart_link"},
+    "burger_menu_button": {"by": "id", "value": "react-burger-menu-btn"},
+    "logout_link": {"by": "id", "value": "logout_sidebar_link"}
+  },
+  "cart": {
+    "page_title": {"by": "css", "value": ".title"},
+    "cart_item": {"by": "css", "value": ".cart_item"},
+    "cart_item_name": {"by": "css", "value": ".inventory_item_name"},
+    "remove_button_template": {
+      "by": "xpath",
+      "value": "//div[contains(@class,'cart_item')][.//div[contains(@class,'inventory_item_name') and normalize-space(.)='{product_name}']]//button"
+    },
+    "checkout_button": {"by": "id", "value": "checkout"},
+    "continue_shopping_button": {"by": "id", "value": "continue-shopping"}
+  },
+  "checkout": {
+    "first_name_input": {"by": "id", "value": "first-name"},
+    "last_name_input": {"by": "id", "value": "last-name"},
+    "postal_code_input": {"by": "id", "value": "postal-code"},
+    "continue_button": {"by": "id", "value": "continue"},
+    "error_banner": {"by": "css", "value": "[data-test='error']"},
+    "summary_subtotal": {"by": "css", "value": ".summary_subtotal_label"},
+    "summary_tax": {"by": "css", "value": ".summary_tax_label"},
+    "summary_total": {"by": "css", "value": ".summary_total_label"},
+    "finish_button": {"by": "id", "value": "finish"},
+    "complete_header": {"by": "css", "value": ".complete-header"},
+    "complete_text": {"by": "css", "value": ".complete-text"},
+    "back_home_button": {"by": "id", "value": "back-to-products"}
+  }
+}

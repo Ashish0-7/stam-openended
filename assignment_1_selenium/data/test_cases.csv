@@ -1,0 +1,12 @@
+test_id,module,test_title,action_type,username,password,products_to_add,products_to_remove,sort_option,first_name,last_name,email,mobile_no,postal_code,expected_url_fragment,expected_title,expected_message,expected_cart_count
+TC01,Authentication,Valid User Login,login_valid,standard_user,secret_sauce,,,,,,,,,/inventory.html,Products,,0
+TC02,Authentication,Invalid Password Login,login_invalid,standard_user,wrong_pass_123,,,,,,,,,/,,Username and password do not match,0
+TC03,Authentication,Locked-Out User Login,login_invalid,locked_out_user,secret_sauce,,,,,,,,,/,,"Sorry, this user has been locked out.",0
+TC04,Authentication,Empty Credentials Validation,login_invalid,,,,,,,,,,,/,,Username is required,0
+TC05,Product Catalog,Sort Products by Price Low to High,sort_price_asc,standard_user,secret_sauce,,,lohi,,,,,,/inventory.html,Products,,0
+TC06,Product Catalog,Sort Products by Name Z to A,sort_name_desc,standard_user,secret_sauce,,,za,,,,,,/inventory.html,Products,,0
+TC07,Shopping Cart,Add Multiple Products to Cart,add_to_cart,standard_user,secret_sauce,Sauce Labs Backpack|Sauce Labs Bike Light,,,,,,,,/cart.html,Your Cart,,2
+TC08,Shopping Cart,Remove Product from Cart,remove_from_cart,standard_user,secret_sauce,Sauce Labs Backpack|Sauce Labs Bolt T-Shirt,Sauce Labs Backpack,,,,,,,/cart.html,Your Cart,,1
+TC09,Checkout,Checkout Validation Missing Postal Code,checkout_validation,standard_user,secret_sauce,Sauce Labs Onesie,,,Aarav,Sharma,aarav.sharma@example.com,9876543210,,/checkout-step-one.html,Checkout: Your Information,Postal Code is required,1
+TC10,Checkout,End-to-End Checkout and Order Confirmation,e2e_checkout,standard_user,secret_sauce,Sauce Labs Backpack|Sauce Labs Fleece Jacket,,,Aarav,Sharma,aarav.sharma@example.com,9876543210,560001,/checkout-complete.html,Checkout: Complete!,Thank you for your order!,2
+TC11,Authentication,User Logout and Session End,logout,standard_user,secret_sauce,,,,,,,,,/,,,0
